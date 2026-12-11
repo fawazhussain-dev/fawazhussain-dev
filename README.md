@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi, I'm Fawaz 👋
+Aspiring data analyst working with Excel, Power BI and SQL.
+I turn messy data into clear dashboards and practical insights.
 
+📍 Based in Calicut, Kerala | Open to on-site data analyst jobs and internships
+📫 fawazhussain001@gmail.com| [LinkedIn](https://www.linkedin.com/in/fawaz-hussain-8b836b233/)
+
+🌱 Currently learning Python for data analysis.
 <!--
 **fawazhussain-dev/fawazhussain-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
