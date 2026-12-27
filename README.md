@@ -41,6 +41,11 @@ I'm looking for entry-level Data Analyst roles and internships.
 </p>
 
 
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg" alt="Snake animation moving across my contribution graph"/>
+</p>
+
+
 ## Connect With Me
 
 [LinkedIn](https://linkedin.com/in/fawaz-hussain-8b836b233)
