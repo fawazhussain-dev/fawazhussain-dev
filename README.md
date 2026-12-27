@@ -1,23 +1,46 @@
-## Hi, I'm Fawaz 👋
-Aspiring Data Analyst | Excel · SQL · Power BI
+ <div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FA932C&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Excel+%7C+Power+BI;Turning+Data+Into+Insights" alt="Typing SVG" />
 
-I turn messy data into clear dashboards and practical insights.
+# Hi, I'm Fawaz Hussain 👋
 
-🔭 Working on: social media usage among people under 30
-🌱 Learning: Python for data analysis
+### Aspiring Data Analyst | Turning Data Into Insights
 
-### Skills
-- Excel:  Pivot tables, Power Query, Power Pivot
-- SQL: Joins, CTEs, window functions
-- Power BI: Data modelling, DAX
+I enjoy exploring data, identifying patterns, and transforming raw information into meaningful insights that support better decisions.
 
-### Featured projects
-- Social Media Usage and Its Impact on Youngsters (link):
-  A real-world data analytics project exploring social media usage patterns among youngsters and its impact on their lifestyle, productivity, and well-being using Excel and Power BI.
-- Hotel Booking Analysis (link):
-  A data analytics project analyzing hotel booking trends, cancellations, customer behavior, and revenue patterns using Excel and Power BI to identify business insights and improve decision-making.
-- Brazilian E-Commerce Sales Analysis – Olist (link):
-  An e-commerce data analytics project analyzing sales performance, customer behavior, product categories, payment methods, and delivery performance using Excel, Power Query, Power Pivot, and Power BI.
+</div>
 
-📍 Calicut, Kerala | Open to internships and on-site data analyst roles
-📫 fawazhussain001@gmail.com | [LinkedIn](https://www.linkedin.com/in/fawaz-hussain-8b836b233/)
+---
+
+## About Me
+
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🔍 Enjoy solving problems through data.
+- 📈 Building practical projects using Excel, SQL and Power BI.
+- 🌱 Continuously learning and improving my analytical skills.
+- 💼 Open to Data Analyst internships and entry-level opportunities.
+
+## 🛠️ Tech Stack
+
+### 📊 Data Analytics & Visualization
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+</p>
+
+### 🗄️ Database & Querying
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+## Featured Projects
+
+More projects coming soon!
+
+---
+
+## Connect With Me
+
+- LinkedIn: https://linkedin.com/in/fawaz-hussain-8b836b233
+
