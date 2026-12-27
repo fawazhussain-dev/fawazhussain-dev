@@ -33,6 +33,13 @@ I'm looking for entry-level Data Analyst roles and internships.
 </table>
 
 
+## GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=fawazhussain-dev&show_icons=true&theme=dark&hide_border=true" alt="GitHub statistics"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=fawazhussain-dev&theme=dark&hide_border=true" alt="Contribution streak"/>
+</p>
+
 
 ## Connect With Me
 
