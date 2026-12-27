@@ -1,15 +1,14 @@
  <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FA932C&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Excel+%7C+Power+BI;Turning+Data+Into+Insights" alt="Typing SVG" />
 
-# Hi, I'm Fawaz Hussain 👋
+<h1 align="center">Fawaz Hussain</h1>
+<p align="center"><b>Aspiring Data Analyst · Data Analytics & Business Intelligence</b></p>
+<p align="center">I turn data into meaningful insights through analysis and visualization. I enjoy solving problems with real-world datasets and am building my skills project by project.</p>
 
-### Aspiring Data Analyst | Turning Data Into Insights
 
-I enjoy exploring data, identifying patterns, and transforming raw information into meaningful insights that support better decisions.
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E0C097&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;SQL+%7C+Excel+%7C+Power+BI;Turning+Data+Into+Meaningful+Insights" alt="Typing animation: Aspiring Data Analyst"/>
+</p>
 </div>
-
----
 
 ## About Me
 
@@ -19,28 +18,23 @@ I enjoy exploring data, identifying patterns, and transforming raw information i
 - 🌱 Continuously learning and improving my analytical skills.
 - 💼 Open to Data Analyst internships and entry-level opportunities.
 
-## 🛠️ Tech Stack
+I'm looking for entry-level Data Analyst roles and internships.
+</div>
 
-### 📊 Data Analytics & Visualization
+## 🛠️ Technology Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/excel.svg" width="110" alt="Excel"/><br/><b>Excel</b></td>
+    <td align="center"><img src="assets/powerbi.svg" width="110" alt="Power BI"/><br/><b>Power BI</b></td>
+    <td align="center"><img src="assets/tableau.svg" width="110" alt="Tableau"/><br/><b>Tableau</b></td>
+    <td align="center"><img src="assets/mysql.svg" width="110" alt="MySQL"/><br/><b>MySQL</b></td>
+  </tr>
+</table>
 
-### 🗄️ Database & Querying
 
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-## Featured Projects
-
-More projects coming soon!
-
----
 
 ## Connect With Me
 
-- LinkedIn: https://linkedin.com/in/fawaz-hussain-8b836b233
+[LinkedIn](https://linkedin.com/in/fawaz-hussain-8b836b233)
 
