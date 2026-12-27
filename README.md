@@ -27,7 +27,7 @@ I'm looking for entry-level Data Analyst roles and internships.
   <tr>
     <td align="center"><img src="assets/excel.svg" width="110" alt="Excel"/><br/><b>Excel</b></td>
     <td align="center"><img src="assets/powerbi.svg" width="110" alt="Power BI"/><br/><b>Power BI</b></td>
-    <td align="center"><img src="assets/tableau.svg" width="110" alt="Tableau"/><br/><b>Tableau</b></td>
+    <!-- <td align="center"><img src="assets/tableau.svg" width="110" alt="Tableau"/><br/><b>Tableau</b></td> -->
     <td align="center"><img src="assets/mysql.svg" width="110" alt="MySQL"/><br/><b>MySQL</b></td>
   </tr>
 </table>
