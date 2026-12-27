@@ -32,6 +32,13 @@ I'm looking for entry-level Data Analyst roles and internships.
   </tr>
 </table>
 
+## Featured Projects
+
+### [YouTube Trending Videos Analysis](https://github.com/fawazhussain-dev/youtube-trending-videos-analysis)
+SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by category, country, channel and video duration.
+
+`MySQL` `SQL`
+
 
 ## GitHub Activity
 
