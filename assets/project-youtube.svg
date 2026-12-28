@@ -1,34 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img" aria-labelledby="title desc">
 <title id="title">YouTube Trending Videos Analysis</title><desc id="desc">Kaggle dataset explored with MySQL. Video engagement, categories and country trends.</desc>
 <defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".075"/><stop offset=".55" stop-color="#FFFFFF" stop-opacity=".025"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".045"/></linearGradient>
- <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-  <stop offset="0%" stop-color="#8BB8D8"><animate attributeName="stop-color" values="#8BB8D8;#B6C9D8;#547FA8;#8BB8D8" dur="8s" repeatCount="indefinite"/></stop>
-  <stop offset="50%" stop-color="#547FA8"><animate attributeName="stop-color" values="#547FA8;#8BB8D8;#B6C9D8;#547FA8" dur="8s" repeatCount="indefinite"/></stop>
-  <stop offset="100%" stop-color="#B6C9D8"><animate attributeName="stop-color" values="#B6C9D8;#547FA8;#8BB8D8;#B6C9D8" dur="8s" repeatCount="indefinite"/></stop>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".045"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".012"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".03"/></linearGradient>
+ <linearGradient id="edge" x1="-100%" y1="0%" x2="100%" y2="0%">
+  <stop offset="0%" stop-color="#667789"/>
+  <stop offset="50%" stop-color="#A0AAB5"/>
+  <stop offset="100%" stop-color="#777F89"/>
+  <animate attributeName="x1" values="-100%;0%;-100%" dur="10s" repeatCount="indefinite"/>
+  <animate attributeName="x2" values="100%;200%;100%" dur="10s" repeatCount="indefinite"/>
  </linearGradient>
- <clipPath id="clip"><rect x="4" y="4" width="532" height="222" rx="21"/></clipPath>
+ <clipPath id="clip"><rect x="4" y="4" width="532" height="222" rx="20"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
  <rect width="540" height="230" fill="#0D1117"/>
- <rect x="4" y="4" width="532" height="222" rx="21" fill="url(#glass)"/>
- <path d="M5 5H535V65Q380 38 250 55T5 67Z" fill="#FFFFFF" fill-opacity=".025"/>
+ <rect x="4" y="4" width="532" height="222" rx="20" fill="url(#glass)"/>
+ <path d="M5 5H535V48Q380 34 250 44T5 49Z" fill="#FFFFFF" fill-opacity=".018"/>
 </g>
-<rect x="2" y="2" width="536" height="226" rx="23" fill="none" stroke="url(#grad)" stroke-width="2.2"/>
-<rect x="5" y="5" width="530" height="220" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+<rect x="2" y="2" width="536" height="226" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.8"/>
+<rect x="5" y="5" width="530" height="220" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
 <text x="29" y="32" class="meta">SQL / DATA ANALYSIS</text><text x="510" y="32" text-anchor="end" class="num">PROJECT 01</text>
 <text x="28" y="91" class="title">YouTube Trending Videos</text><text x="28" y="118" class="sub">Analysis</text>
 <text x="28" y="147" class="body">Kaggle dataset explored with MySQL.</text><text x="28" y="164" class="body">Video engagement, categories and country trends.</text>
-<circle cx="466" cy="96" r="39" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".08"/>
-<g transform="translate(466 96)"><path d="M-13 -17L16 0L-13 17Z" fill="none" stroke="url(#grad)" stroke-width="3.5" stroke-linejoin="round"/></g>
-<rect x="28" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".025" stroke="#8BB8D8" stroke-opacity=".35"/><text x="57" y="194" text-anchor="middle" class="tag">MYSQL</text><rect x="94" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".025" stroke="#8BB8D8" stroke-opacity=".35"/><text x="123" y="194" text-anchor="middle" class="tag">JOINS</text><rect x="160" y="179" width="117.6" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".025" stroke="#8BB8D8" stroke-opacity=".35"/><text x="218.8" y="194" text-anchor="middle" class="tag">WINDOW FUNCTIONS</text>
+<circle cx="466" cy="96" r="38" fill="#FFFFFF" fill-opacity=".012" stroke="#FFFFFF" stroke-opacity=".07"/>
+<g transform="translate(466 96)"><path d="M-12 -16L15 0L-12 16Z" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/></g>
+<rect x="28" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="57" y="194" text-anchor="middle" class="tag">MYSQL</text><rect x="94" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="123" y="194" text-anchor="middle" class="tag">JOINS</text><rect x="160" y="179" width="115" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="217.5" y="194" text-anchor="middle" class="tag">WINDOW FUNCTIONS</text>
 <text x="510" y="216" text-anchor="end" class="cta">OPEN PROJECT ↗</text>
 <style>
-.title{font:700 21px 'Segoe UI',Arial,sans-serif;fill:#F1F5F9;letter-spacing:-.3px}
-.sub{font:700 20px 'Segoe UI',Arial,sans-serif;fill:#D7DEE8;letter-spacing:-.2px}
-.meta{font:700 9px 'Segoe UI',Arial,sans-serif;letter-spacing:1.35px;fill:#8BB8D8}
-.num{font:600 9px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#8995A5}
-.body{font:12px 'Segoe UI',Arial,sans-serif;fill:#AEB8C5}
-.tag{font:700 8px 'Segoe UI',Arial,sans-serif;letter-spacing:.45px;fill:#C4CCD6}
-.cta{font:700 8.5px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#8BB8D8}
+.title{font:700 21px 'Segoe UI',Arial,sans-serif;fill:#E5E7EB;letter-spacing:-.3px}
+.sub{font:600 20px 'Segoe UI',Arial,sans-serif;fill:#C7CDD4;letter-spacing:-.2px}
+.meta{font:700 9px 'Segoe UI',Arial,sans-serif;letter-spacing:1.3px;fill:#AAB2BC}
+.num{font:600 9px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#747D88}
+.body{font:12px 'Segoe UI',Arial,sans-serif;fill:#9CA3AF}
+.tag{font:700 8px 'Segoe UI',Arial,sans-serif;letter-spacing:.4px;fill:#AEB6C0}
+.cta{font:700 8.5px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#AAB2BC}
 </style></svg>
