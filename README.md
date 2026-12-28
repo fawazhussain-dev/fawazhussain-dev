@@ -35,19 +35,23 @@ I'm looking for entry-level Data Analyst roles and internships.
 
 ## 🚀 Featured Projects
 
+### 🛒 [Olist Brazilian E-Commerce Analysis](https://github.com/fawazhussain-dev/Excel_Project_Olist)
 
+Analysis of a Brazilian e-commerce dataset using Excel, exploring sales performance, customer behaviour, product trends, delivery performance, payments and customer reviews.
 
-### 📊 [YouTube Trending Videos Analysis](https://github.com/fawazhussain-dev/youtube-trending-videos-analysis)
-
-SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by category, country, channel and video duration.
-
-`MySQL` `SQL`
+`Excel` `Power Query` `Power Pivot` `DAX`
 
 ### 📱 [Social Media Usage Among Youngsters](https://github.com/fawazhussain-dev/social-media-usage-analysis)
 
 Excel and Power BI dashboards on social media habits, screen time and self-reported effects, built from real survey data by a three-member team.
 
 `Excel` `Power BI`
+
+### 📊 [YouTube Trending Videos Analysis](https://github.com/fawazhussain-dev/youtube-trending-videos-analysis)
+
+SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by category, country, channel and video duration.
+
+`MySQL` `SQL`
 
 ---
 
