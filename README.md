@@ -31,29 +31,74 @@ I'm looking for entry-level Data Analyst roles and internships.
   </tr>
 </table>
 
-## 🚀 Featured Projects
 
-### 🛒 [Olist Brazilian E-Commerce Analysis](https://github.com/fawazhussain-dev/Excel_Project_Olist)
 
-Analysis of a Brazilian e-commerce dataset using Excel, exploring sales performance, customer behaviour, product trends, delivery performance, payments and customer reviews.
+<h2 align="center">🚀 Featured Projects</h2>
 
-`Excel` `Power Query` `Power Pivot` `DAX`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=60A5FA&center=true&vCenter=true&width=500&lines=Real-World+Data+Analysis;Turning+Raw+Data+Into+Insights;Explore+My+Projects+Below" />
+</p>
 
-### 📱 [Social Media Usage Among Youngsters](https://github.com/fawazhussain-dev/social-media-usage-analysis)
+<table>
+<tr>
+<td width="50%" align="center">
 
-Excel and Power BI dashboards on social media habits, screen time and self-reported effects, built from real survey data by a three-member team.
+<a href="https://github.com/fawazhussain-dev/SQL_Project_Main">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=SQL_Project_Main&theme=transparent&hide_border=false&border_color=3B82F6&border_radius=16&title_color=60A5FA&text_color=C9D1D9&icon_color=38BDF8" width="100%" alt="YouTube SQL Project"/>
+</a>
+
+**YouTube Trending Videos Analysis**
+
+Kaggle dataset analysis using MySQL, exploring video engagement, categories and country-level trends.
+
+`MySQL` `SQL` `Data Analysis`
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/fawazhussain-dev/Excel_Project_Olist">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=Excel_Project_Olist&theme=transparent&hide_border=false&border_color=10B981&border_radius=16&title_color=34D399&text_color=C9D1D9&icon_color=6EE7B7" width="100%" alt="Olist Excel Project"/>
+</a>
+
+**Olist E-Commerce Analysis**
+
+Brazilian e-commerce analysis covering sales, customers, products, delivery and payments.
+
+`Excel` `Power Query` `Power Pivot`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<a href="https://github.com/fawazhussain-dev/Social-media-usage-analysis">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=Social-media-usage-analysis&theme=transparent&hide_border=false&border_color=8B5CF6&border_radius=16&title_color=A78BFA&text_color=C9D1D9&icon_color=C4B5FD" width="100%" alt="Social Media Analysis"/>
+</a>
+
+**Social Media Usage Among Youngsters**
+
+Team project exploring social media habits, screen time and lifestyle patterns.
 
 `Excel` `Power BI`
 
-### 📊 [YouTube Trending Videos Analysis](https://github.com/fawazhussain-dev/youtube-trending-videos-analysis)
+</td>
+<td width="50%" align="center">
 
-SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by category, country, channel and video duration.
+<a href="https://github.com/fawazhussain-dev/power-bi-Project">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=power-bi-Project&theme=transparent&hide_border=false&border_color=F59E0B&border_radius=16&title_color=FBBF24&text_color=C9D1D9&icon_color=FCD34D" width="100%" alt="Power BI Projects"/>
+</a>
 
-`MySQL` `SQL`
+**Power BI Projects**
 
----
+A collection of dashboard and business intelligence work.
 
-<!-- ## 📈 GitHub Activity -->
+`Power BI` `DAX` `Data Visualisation`
+
+</td>
+</tr>
+</table>
+
 
 <h2 align="center">GitHub Activity</h2>
 
@@ -66,23 +111,14 @@ SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by cat
 
 
 
-<h2 align="center">Contribution Activity</h2>
+<h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg"
-    />
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
 
