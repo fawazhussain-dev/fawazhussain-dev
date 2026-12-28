@@ -65,9 +65,26 @@ SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by cat
 </p>
 
 
+
+<h2 align="center">Contribution Activity</h2>
+
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg" alt="Contribution snake animation"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg"
+    />
+  </picture>
 </p>
+
 
 ---
 
