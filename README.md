@@ -43,24 +43,24 @@ I'm looking for entry-level Data Analyst roles and internships.
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/fawazhussain-dev/SQL_Project_Main">
-        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-youtube.svg?v=monochrome2" width="100%" alt="YouTube Trending Videos Analysis"/>
+        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-youtube.svg?v=glassmotion3" width="100%" alt="YouTube Trending Videos Analysis"/>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/fawazhussain-dev/Excel_Project_Olist">
-        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-olist.svg?v=monochrome2" width="100%" alt="Olist E-Commerce Analysis"/>
+        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-olist.svg?v=glassmotion3" width="100%" alt="Olist E-Commerce Analysis"/>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/fawazhussain-dev/Social-media-usage-analysis">
-        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-social-media.svg?v=monochrome2" width="100%" alt="Social Media Usage Among Youngsters"/>
+        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-social-media.svg?v=glassmotion3" width="100%" alt="Social Media Usage Among Youngsters"/>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/fawazhussain-dev/power-bi-Project">
-        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-powerbi.svg?v=monochrome2" width="100%" alt="Power BI Projects"/>
+        <img src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/main/assets/project-powerbi.svg?v=glassmotion3" width="100%" alt="Power BI Projects"/>
       </a>
     </td>
   </tr>
