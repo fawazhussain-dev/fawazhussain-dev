@@ -31,8 +31,6 @@ I'm looking for entry-level Data Analyst roles and internships.
   </tr>
 </table>
 
----
-
 ## 🚀 Featured Projects
 
 ### 🛒 [Olist Brazilian E-Commerce Analysis](https://github.com/fawazhussain-dev/Excel_Project_Olist)
