@@ -39,6 +39,10 @@ SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by cat
 
 `MySQL` `SQL`
 
+### [Social Media Usage Among Youngsters](https://github.com/fawazhussain-dev/social-media-usage-analysis)
+Excel and Power BI dashboards on social media habits, screen time and self-reported effects, built from real survey data by a three-member team.
+
+`Excel` `Power BI`
 
 ## GitHub Activity
 
