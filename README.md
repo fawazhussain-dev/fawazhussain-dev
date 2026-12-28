@@ -53,12 +53,17 @@ SQL analysis of a Kaggle dataset in MySQL, exploring views and engagement by cat
 
 ---
 
-## 📈 GitHub Activity
+<!-- ## 📈 GitHub Activity -->
+
+<h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=fawazhussain-dev&show_icons=true&theme=dark&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=fawazhussain-dev&theme=dark&hide_border=true" alt="Contribution streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=fawazhussain-dev&theme=dark&hide_border=true&background=0D1117&ring=FF4C29&fire=FF4C29&currStreakLabel=FF4C29"
+    alt="GitHub Streak Stats"
+  />
 </p>
+
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/fawazhussain-dev/fawazhussain-dev/output/snake.svg" alt="Contribution snake animation"/>
