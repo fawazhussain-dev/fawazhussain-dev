@@ -36,69 +36,35 @@ I'm looking for entry-level Data Analyst roles and internships.
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=60A5FA&center=true&vCenter=true&width=500&lines=Real-World+Data+Analysis;Turning+Raw+Data+Into+Insights;Explore+My+Projects+Below" />
+  <i>Selected work in data analytics, SQL and business intelligence</i>
 </p>
 
 <table>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/fawazhussain-dev/SQL_Project_Main">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=SQL_Project_Main&theme=transparent&hide_border=false&border_color=3B82F6&border_radius=16&title_color=60A5FA&text_color=C9D1D9&icon_color=38BDF8" width="100%" alt="YouTube SQL Project"/>
-</a>
-
-**YouTube Trending Videos Analysis**
-
-Kaggle dataset analysis using MySQL, exploring video engagement, categories and country-level trends.
-
-`MySQL` `SQL` `Data Analysis`
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/fawazhussain-dev/Excel_Project_Olist">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=Excel_Project_Olist&theme=transparent&hide_border=false&border_color=10B981&border_radius=16&title_color=34D399&text_color=C9D1D9&icon_color=6EE7B7" width="100%" alt="Olist Excel Project"/>
-</a>
-
-**Olist E-Commerce Analysis**
-
-Brazilian e-commerce analysis covering sales, customers, products, delivery and payments.
-
-`Excel` `Power Query` `Power Pivot`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/fawazhussain-dev/Social-media-usage-analysis">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=Social-media-usage-analysis&theme=transparent&hide_border=false&border_color=8B5CF6&border_radius=16&title_color=A78BFA&text_color=C9D1D9&icon_color=C4B5FD" width="100%" alt="Social Media Analysis"/>
-</a>
-
-**Social Media Usage Among Youngsters**
-
-Team project exploring social media habits, screen time and lifestyle patterns.
-
-`Excel` `Power BI`
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/fawazhussain-dev/power-bi-Project">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=fawazhussain-dev&repo=power-bi-Project&theme=transparent&hide_border=false&border_color=F59E0B&border_radius=16&title_color=FBBF24&text_color=C9D1D9&icon_color=FCD34D" width="100%" alt="Power BI Projects"/>
-</a>
-
-**Power BI Projects**
-
-A collection of dashboard and business intelligence work.
-
-`Power BI` `DAX` `Data Visualisation`
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/fawazhussain-dev/SQL_Project_Main">
+        <img src="assets/project-youtube.svg" width="100%" alt="YouTube Trending Videos Analysis"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/fawazhussain-dev/Excel_Project_Olist">
+        <img src="assets/project-olist.svg" width="100%" alt="Olist E-Commerce Analysis"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/fawazhussain-dev/Social-media-usage-analysis">
+        <img src="assets/project-social-media.svg" width="100%" alt="Social Media Usage Among Youngsters"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/fawazhussain-dev/power-bi-Project">
+        <img src="assets/project-powerbi.svg" width="100%" alt="Power BI Projects"/>
+      </a>
+    </td>
+  </tr>
 </table>
-
 
 <h2 align="center">GitHub Activity</h2>
 
