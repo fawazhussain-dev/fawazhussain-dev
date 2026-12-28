@@ -1,17 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img" aria-labelledby="title desc">
 <title id="title">YouTube Trending Videos Analysis</title><desc id="desc">Kaggle dataset explored with MySQL. Video engagement, categories and country trends.</desc>
 <defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".13"/><stop offset=".38" stop-color="#FFFFFF" stop-opacity=".055"/><stop offset=".72" stop-color="#AAB4C0" stop-opacity=".025"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".075"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".13"/><stop offset=".38" stop-color="#FFFFFF" stop-opacity=".055"/><stop offset=".72" stop-color="#AAB4C0" stop-opacity=".025"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".075"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".11"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
- <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
-  <stop offset="0%" stop-color="#667789"/><stop offset="50%" stop-color="#A0AAB5"/><stop offset="100%" stop-color="#777F89"/>
-  <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="12s" repeatCount="indefinite"/>
- </linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#667789"/><stop offset="50%" stop-color="#A0AAB5"/><stop offset="100%" stop-color="#777F89"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="12s" repeatCount="indefinite"/></linearGradient>
  <clipPath id="clip"><rect x="4" y="4" width="532" height="222" rx="20"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
  <rect width="540" height="230" fill="#0D1117"/>
- <rect x="4" y="4" width="532" height="222" rx="20" fill="url(#glass)"/>
+ <rect x="4" y="4" width="532" height="222" rx="20" fill="url(#glass)"/><path d="M6 6H534V74Q385 38 260 53T6 78Z" fill="#FFFFFF" fill-opacity=".045"/><rect x="-540" y="5" width="260" height="218" fill="url(#sheen)" opacity=".42"><animateTransform attributeName="transform" type="translate" values="0 0;1100 0;0 0" dur="14s" repeatCount="indefinite"/></rect>
  <path d="M6 6H534V74Q385 38 260 53T6 78Z" fill="#FFFFFF" fill-opacity=".045"/>
  <rect x="-540" y="5" width="260" height="218" fill="url(#sheen)" opacity=".42"><animateTransform attributeName="transform" type="translate" values="0 0;1100 0;0 0" dur="14s" repeatCount="indefinite"/></rect>
  <path d="M5 5H535V48Q380 34 250 44T5 49Z" fill="#FFFFFF" fill-opacity=".018"/>
@@ -21,7 +18,7 @@
 <text x="29" y="32" class="meta">SQL / DATA ANALYSIS</text><text x="510" y="32" text-anchor="end" class="num">PROJECT 01</text>
 <text x="28" y="91" class="title">YouTube Trending Videos</text><text x="28" y="118" class="sub">Analysis</text>
 <text x="28" y="147" class="body">Kaggle dataset explored with MySQL.</text><text x="28" y="164" class="body">Video engagement, categories and country trends.</text>
-<circle cx="466" cy="96" r="38" fill="#FFFFFF" fill-opacity=".012" stroke="#FFFFFF" stroke-opacity=".07"/>
+<circle cx="466" cy="96" r="38" fill="#FFFFFF" fill-opacity=".012" stroke="#FFFFFF" stroke-opacity=".22"/>
 <g transform="translate(466 96)"><path d="M-12 -16L15 0L-12 16Z" fill="none" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/></g>
 <rect x="28" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="57" y="194" text-anchor="middle" class="tag">MYSQL</text><rect x="94" y="179" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="123" y="194" text-anchor="middle" class="tag">JOINS</text><rect x="160" y="179" width="115" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="217.5" y="194" text-anchor="middle" class="tag">WINDOW FUNCTIONS</text>
 <text x="510" y="216" text-anchor="end" class="cta">OPEN PROJECT ↗</text>
