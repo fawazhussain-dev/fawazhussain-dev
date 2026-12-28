@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:2563EB,100:0F766E&height=180&section=header&text=Fawaz%20Hussain&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=Aspiring%20Data%20Analyst&descSize=18&descAlignY=65" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E0C097&center=true&vCenter=true&width=600&lines=SQL+%7C+Excel+%7C+Power+BI;Turning+Data+Into+Insights;Learning+Through+Real-World+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E0C097&center=true&vCenter=true&width=600&lines=Excel+%7C+Power+BI+%7C+SQL;Turning+Data+Into+Insights;Learning+Through+Real-World+Projects" />
 
 </div>
 
