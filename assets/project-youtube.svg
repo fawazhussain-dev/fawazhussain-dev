@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img" aria-labelledby="title desc">
+<title id="title">YouTube Trending Videos Analysis</title>
+<desc id="desc">Kaggle dataset explored with MySQL. Video engagement, categories and country trends.</desc>
+<style>
+  .bg{fill:#0d1117}
+  .title{font:700 23px 'Segoe UI',Arial,sans-serif;fill:#f0f6fc}
+  .sub{font:700 23px 'Segoe UI',Arial,sans-serif;fill:#f0f6fc}
+  .meta{font:600 10px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#38BDF8}
+  .body{font:13px 'Segoe UI',Arial,sans-serif;fill:#9da7b3}
+  .tag{font:600 9px 'Segoe UI',Arial,sans-serif;letter-spacing:.5px;fill:#38BDF8}
+  .num{font:700 12px 'Segoe UI',Arial,sans-serif;fill:#8b949e}
+  .border{fill:none;stroke:url(#grad);stroke-width:1.7;stroke-dasharray:160 22;stroke-linecap:round;animation:flow 8s linear infinite}
+  .glow{fill:none;stroke:#38BDF8;stroke-width:5;stroke-opacity:.10;filter:url(#blur)}
+  @keyframes flow{to{stroke-dashoffset:-728}}
+  @media(prefers-reduced-motion:reduce){.border{animation:none}}
+</style>
+<defs>
+  <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#38BDF8"/>
+    <stop offset="50%" stop-color="#2563EB"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
+  </linearGradient>
+  <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect class="bg" x="1" y="1" width="538" height="228" rx="20"/>
+<rect class="glow" x="2" y="2" width="536" height="226" rx="19"/>
+<rect class="border" x="1.5" y="1.5" width="537" height="227" rx="19"/>
+<rect x="18" y="20" width="3" height="32" rx="1.5" fill="#38BDF8"/>
+<text x="30" y="33" class="meta">SQL  /  DATA ANALYSIS</text>
+<text x="510" y="33" text-anchor="end" class="num">PROJECT 01</text>
+<circle cx="474" cy="82" r="39" fill="#38BDF8" fill-opacity=".09" stroke="#38BDF8" stroke-opacity=".28"/><path d="M466 63 L492 82 L466 101 Z" fill="#38BDF8"/>
+<text x="28" y="91" class="title">YouTube Trending Videos</text>
+<text x="28" y="119" class="sub">Analysis</text>
+<text x="28" y="145" class="body">Kaggle dataset explored with MySQL.</text>
+<text x="28" y="162" class="body">Video engagement, categories and country trends.</text>
+<rect x="28" y="174" width="59.5" height="25" rx="12.5" fill="#38BDF8" fill-opacity=".10" stroke="#38BDF8" stroke-opacity=".32"/><text x="57.75" y="190.5" text-anchor="middle" class="tag">MYSQL</text><rect x="95.5" y="174" width="59.5" height="25" rx="12.5" fill="#38BDF8" fill-opacity=".10" stroke="#38BDF8" stroke-opacity=".32"/><text x="125.25" y="190.5" text-anchor="middle" class="tag">JOINS</text><rect x="163" y="174" width="137.6" height="25" rx="12.5" fill="#38BDF8" fill-opacity=".10" stroke="#38BDF8" stroke-opacity=".32"/><text x="231.8" y="190.5" text-anchor="middle" class="tag">WINDOW FUNCTIONS</text>
+<text x="510" y="215" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="600" fill="#38BDF8">OPEN PROJECT ↗</text>
+</svg>
