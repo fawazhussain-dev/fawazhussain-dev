@@ -2,7 +2,7 @@
 <title id="title">Olist E-Commerce</title><desc id="desc">Brazilian e-commerce data analysis. Sales, customers, products and delivery.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".145"/><stop offset=".42" stop-color="#FFFFFF" stop-opacity=".075"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".035"/></linearGradient>
- <linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78968A"><animate attributeName="stop-color" values="#78968A;#A5B6A9;#647F74;#78968A" dur="8s" repeatCount="indefinite"/></stop><stop offset=".52" stop-color="#A5B6A9"><animate attributeName="stop-color" values="#A5B6A9;#647F74;#78968A;#A5B6A9" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#647F74"><animate attributeName="stop-color" values="#647F74;#78968A;#A5B6A9;#647F74" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+ <linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8EAB9D"><animate attributeName="stop-color" values="#8EAB9D;#B7C8BB;#7D998B;#8EAB9D" dur="8s" repeatCount="indefinite"/></stop><stop offset=".52" stop-color="#B7C8BB"><animate attributeName="stop-color" values="#B7C8BB;#7D998B;#8EAB9D;#B7C8BB" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#7D998B"><animate attributeName="stop-color" values="#7D998B;#8EAB9D;#B7C8BB;#7D998B" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
  <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
  <clipPath id="clip"><rect x="2" y="2" width="536" height="226" rx="21"/></clipPath>
 </defs>
@@ -11,9 +11,9 @@
  <rect x="3" y="3" width="534" height="224" rx="20" fill="url(#bg)"/>
  <path d="M4 4 H536 Q500 40 390 43 H4Z" fill="url(#reflection)" opacity=".42"/>
  <path d="M4 4 H536" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="1"/>
- <circle cx="68" cy="104" r="43" fill="#78968A" fill-opacity=".045"/>
- <path d="M39 86 H48 L55 111 H88 L96 93 H53" fill="none" stroke="#D8DEE7" stroke-opacity=".8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="61" cy="120" r="4" fill="#78968A"/><circle cx="84" cy="120" r="4" fill="#78968A"/>
- <text x="126" y="54" fill="#A5B6A9" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.1">EXCEL • E-COMMERCE</text>
+ <circle cx="68" cy="104" r="43" fill="#8EAB9D" fill-opacity=".045"/>
+ <path d="M39 86 H48 L55 111 H88 L96 93 H53" fill="none" stroke="#D8DEE7" stroke-opacity=".8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="61" cy="120" r="4" fill="#8EAB9D"/><circle cx="84" cy="120" r="4" fill="#8EAB9D"/>
+ <text x="126" y="54" fill="#B7C8BB" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.1">EXCEL • E-COMMERCE</text>
  <text x="126" y="91" fill="#F0F2F5" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Olist E-Commerce</text>
  <text x="126" y="119" fill="#C2C8D0" font-family="Arial, Helvetica, sans-serif" font-size="12">Brazilian e-commerce data analysis.</text>
  <text x="126" y="138" fill="#AEB6C1" font-family="Arial, Helvetica, sans-serif" font-size="12">Sales, customers, products and delivery.</text>
