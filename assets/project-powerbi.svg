@@ -1,17 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img" aria-labelledby="title desc">
-<title id="title">Social Media and Mental Health</title><desc id="desc">Power BI analysis exploring screen time, social media habits and wellbeing.</desc>
+<title id="title">Social Media & Mental Health</title><desc id="desc">A Power BI analysis of screen-time patterns. Explores digital habits and mental wellbeing.</desc>
 <defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".13"/><stop offset=".38" stop-color="#FFFFFF" stop-opacity=".055"/><stop offset=".72" stop-color="#AAB4C0" stop-opacity=".025"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".075"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".11"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
- <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop offset="0%" stop-color="#77716B"/><stop offset="50%" stop-color="#C2BBB2"/><stop offset="100%" stop-color="#89827A"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="12s" repeatCount="indefinite"/></linearGradient>
- <clipPath id="clip"><rect x="4" y="4" width="532" height="222" rx="20"/></clipPath>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".145"/><stop offset=".42" stop-color="#FFFFFF" stop-opacity=".075"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".035"/></linearGradient>
+ <linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8D91A4"><animate attributeName="stop-color" values="#8D91A4;#B7B9C6;#777D92;#8D91A4" dur="8s" repeatCount="indefinite"/></stop><stop offset=".52" stop-color="#B7B9C6"><animate attributeName="stop-color" values="#B7B9C6;#777D92;#8D91A4;#B7B9C6" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#777D92"><animate attributeName="stop-color" values="#777D92;#8D91A4;#B7B9C6;#777D92" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <clipPath id="clip"><rect x="2" y="2" width="536" height="226" rx="21"/></clipPath>
 </defs>
-<g clip-path="url(#clip)"><rect width="540" height="230" fill="#0D1117"/><rect x="4" y="4" width="532" height="222" rx="20" fill="url(#glass)"/><path d="M6 6H534V74Q385 38 260 53T6 78Z" fill="#FFFFFF" fill-opacity=".045"/><rect x="-540" y="5" width="260" height="218" fill="url(#sheen)" opacity=".42"><animateTransform attributeName="transform" type="translate" values="0 0;1100 0;0 0" dur="14s" repeatCount="indefinite"/></rect><path d="M5 5H535V48Q380 34 250 44T5 49Z" fill="#FFFFFF" fill-opacity=".018"/></g>
-<rect x="2" y="2" width="536" height="226" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.8"/><rect x="5" y="5" width="530" height="220" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity=".22"/>
-<text x="29" y="32" class="meta">POWER BI / WELLBEING</text><text x="510" y="32" text-anchor="end" class="num">PROJECT 04</text>
-<text x="28" y="91" class="title">Social Media &amp;</text><text x="28" y="118" class="sub">Mental Health</text>
-<text x="28" y="147" class="body">Exploring screen time, habits and wellbeing.</text><text x="28" y="164" class="body">Power BI dashboard and data insights.</text>
-<circle cx="466" cy="96" r="38" fill="#FFFFFF" fill-opacity=".012" stroke="#FFFFFF" stroke-opacity=".07"/>
-<g transform="translate(466 96)"><circle cx="0" cy="-12" r="12" fill="none" stroke="url(#edge)" stroke-width="2.5"/><path d="M-20 24Q-18 2 0 2Q18 2 20 24M-12 -12h5l4 -6 5 12 4 -6h6" fill="none" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g class="tag"><rect x="28" y="179" width="78" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="67" y="194" text-anchor="middle">POWER BI</text><rect x="114" y="179" width="52" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="140" y="194" text-anchor="middle">DAX</text><rect x="174" y="179" width="106" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".018" stroke="#9CA3AF" stroke-opacity=".18"/><text x="227" y="194" text-anchor="middle">DATA ANALYSIS</text></g>
-<text x="510" y="216" text-anchor="end" class="cta">OPEN PROJECT ↗</text>
-<style>.title{font:700 21px 'Segoe UI',Arial,sans-serif;fill:#E5E7EB;letter-spacing:-.3px}.sub{font:600 20px 'Segoe UI',Arial,sans-serif;fill:#C7CDD4;letter-spacing:-.2px}.meta{font:700 9px 'Segoe UI',Arial,sans-serif;letter-spacing:1.3px;fill:#AAB2BC}.num{font:600 9px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#747D88}.body{font:12px 'Segoe UI',Arial,sans-serif;fill:#9CA3AF}.tag{font:700 8px 'Segoe UI',Arial,sans-serif;letter-spacing:.4px;fill:#AEB6C0}.cta{font:700 8.5px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#AAB2BC}</style></svg>
+<rect x="1.5" y="1.5" width="537" height="227" rx="22" fill="#0D1117" stroke="url(#border)" stroke-width="1.8"/>
+<g clip-path="url(#clip)">
+ <rect x="3" y="3" width="534" height="224" rx="20" fill="url(#bg)"/>
+ <path d="M4 4 H536 Q500 40 390 43 H4Z" fill="url(#reflection)" opacity=".42"/>
+ <path d="M4 4 H536" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="1"/>
+ <circle cx="68" cy="104" r="43" fill="#8D91A4" fill-opacity=".045"/>
+ <path d="M67 81 C55 70 37 80 40 98 C43 115 67 128 67 128 C67 128 91 115 94 98 C97 80 79 70 67 81Z" fill="#8D91A4" fill-opacity=".2" stroke="#D8DEE7" stroke-opacity=".75" stroke-width="2"/><path d="M50 100 H61 L67 89 L74 108 L80 99 H86" fill="none" stroke="#B7B9C6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="126" y="54" fill="#B7B9C6" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.1">POWER BI • WELLBEING</text>
+ <text x="126" y="91" fill="#F0F2F5" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Social Media & Mental Health</text>
+ <text x="126" y="119" fill="#C2C8D0" font-family="Arial, Helvetica, sans-serif" font-size="12">A Power BI analysis of screen-time patterns.</text>
+ <text x="126" y="138" fill="#AEB6C1" font-family="Arial, Helvetica, sans-serif" font-size="12">Explores digital habits and mental wellbeing.</text>
+ <g font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing=".7">
+  <rect x="126" y="161" width="72" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".13"/><text x="136" y="176" fill="#D5DAE1">POWER BI</text>
+  <rect x="190" y="161" width="39.5" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".13"/><text x="200" y="176" fill="#D5DAE1">DAX</text>
+  <rect x="231.5" y="161" width="104.5" height="23" rx="11.5" fill="#FFFFFF" fill-opacity=".055" stroke="#FFFFFF" stroke-opacity=".13"/><text x="241.5" y="176" fill="#D5DAE1">DATA ANALYSIS</text>
+ </g>
+ <text x="486" y="207" fill="#AEB6C1" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.2" text-anchor="end">VIEW PROJECT ↗</text>
+</g>
+</svg>
