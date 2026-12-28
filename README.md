@@ -8,6 +8,8 @@
 
 ## 👨🏻‍💻 About Me
 
+<img align="right" width="300" src="assets/Programming Animation.svg" />
+
 - 📊 Interested in Data Analytics and Business Intelligence.
 - 🔍 Enjoy solving problems through data.
 - 📈 Building practical projects using Excel, SQL and Power BI.
@@ -16,9 +18,7 @@
 
 I'm looking for entry-level Data Analyst roles and internships.
 
-<div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Animated developer working at computer"/>
-</div>
+<br clear="right"/>
 ---
 
 ## 🛠️ Technology Stack
