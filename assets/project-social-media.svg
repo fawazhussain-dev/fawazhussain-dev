@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" role="img" aria-labelledby="title desc">
 <title id="title">Social Media Usage Among Youngsters</title><desc id="desc">Three-member team project using survey data. Explores screen time, habits and lifestyle.</desc>
 <defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".045"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".012"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".03"/></linearGradient>
- <linearGradient id="edge" x1="-100%" y1="0%" x2="100%" y2="0%">
-  <stop offset="0%" stop-color="#777184"/>
-  <stop offset="50%" stop-color="#AAA5B5"/>
-  <stop offset="100%" stop-color="#817B8D"/>
-  <animate attributeName="x1" values="-100%;0%;-100%" dur="10s" repeatCount="indefinite"/>
-  <animate attributeName="x2" values="100%;200%;100%" dur="10s" repeatCount="indefinite"/>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".13"/><stop offset=".38" stop-color="#FFFFFF" stop-opacity=".055"/><stop offset=".72" stop-color="#AAB4C0" stop-opacity=".025"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".075"/></linearGradient>
+ <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".11"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+  <stop offset="0%" stop-color="#777184"/><stop offset="50%" stop-color="#AAA5B5"/><stop offset="100%" stop-color="#817B8D"/>
+  <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="12s" repeatCount="indefinite"/>
  </linearGradient>
  <clipPath id="clip"><rect x="4" y="4" width="532" height="222" rx="20"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
  <rect width="540" height="230" fill="#0D1117"/>
  <rect x="4" y="4" width="532" height="222" rx="20" fill="url(#glass)"/>
+ <path d="M6 6H534V74Q385 38 260 53T6 78Z" fill="#FFFFFF" fill-opacity=".045"/>
+ <rect x="-540" y="5" width="260" height="218" fill="url(#sheen)" opacity=".42"><animateTransform attributeName="transform" type="translate" values="0 0;1100 0;0 0" dur="14s" repeatCount="indefinite"/></rect>
  <path d="M5 5H535V48Q380 34 250 44T5 49Z" fill="#FFFFFF" fill-opacity=".018"/>
 </g>
 <rect x="2" y="2" width="536" height="226" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.8"/>
-<rect x="5" y="5" width="530" height="220" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+<rect x="5" y="5" width="530" height="220" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity=".22"/>
 <text x="29" y="32" class="meta">TEAM PROJECT / BI</text><text x="510" y="32" text-anchor="end" class="num">PROJECT 03</text>
 <text x="28" y="91" class="title">Social Media Usage</text><text x="28" y="118" class="sub">Among Youngsters</text>
 <text x="28" y="147" class="body">Three-member team project using survey data.</text><text x="28" y="164" class="body">Explores screen time, habits and lifestyle.</text>
